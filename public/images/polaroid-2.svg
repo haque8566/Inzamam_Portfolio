@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="400" fill="url(#g)"/>
+  <circle cx="260" cy="65" r="70" fill="#ff2fb4" opacity="0.22"/>
+  <rect x="26" y="70" width="268" height="220" rx="16" fill="#09090b" opacity="0.86" stroke="#ff2fb4" stroke-opacity="0.45"/>
+  <circle cx="48" cy="92" r="5" fill="#ef4444"/>
+  <circle cx="66" cy="92" r="5" fill="#eab308"/>
+  <circle cx="84" cy="92" r="5" fill="#22c55e"/>
+  <text x="44" y="136" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ff2fb4" letter-spacing="2">PRODUCTION SHIP</text>
+  <text x="44" y="176" font-family="monospace" font-size="14" fill="#e4e4e7">✓ Build passed 23/23</text>
+  <text x="44" y="208" font-family="monospace" font-size="14" fill="#a1a1aa">✓ Lighthouse 99/100</text>
+  <text x="44" y="240" font-family="monospace" font-size="14" fill="#ff2fb4">✓ Zero downtime</text>
+</svg>
